@@ -1,0 +1,21 @@
+{
+  "name": "hormuz-dashboard-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Intern Data Analytics Assignment: Geopolitical Impact of the Strait of Hormuz on Malaysian Industries",
+  "author": "Alif Farhan Bin Mohd Faizrul Hisham",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.1"
+  }
+}

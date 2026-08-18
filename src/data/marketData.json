@@ -1,0 +1,47 @@
+{
+  "kpis": {
+    "brentCrude": { "value": "$88.19", "delta": "Up from $76.80 on 10 Jul", "direction": "up" },
+    "usdMyr": { "value": "4.0950", "delta": "Ringgit weaker this month", "direction": "up" },
+    "energyIndex": { "value": "777.40", "delta": "Up 1.45 percent on 20 Jul", "direction": "up" },
+    "crisisDuration": { "value": "Approx 143 days", "delta": "Since 28 Feb 2026", "direction": "neutral" }
+  },
+  "oilSeries": [
+    { "label": "16 Dec 25", "value": 58.66 },
+    { "label": "10 Jul", "value": 76.80 },
+    { "label": "17 Jul", "value": 88.10 },
+    { "label": "19 Jul", "value": 88.10 },
+    { "label": "20 Jul open", "value": 88.19 },
+    { "label": "20 Jul spike", "value": 91.41 },
+    { "label": "30 Apr peak", "value": 126.41 }
+  ],
+  "fxSeries": [
+    { "label": "7 Apr", "value": 4.0380 },
+    { "label": "1 Jul", "value": 4.0755 },
+    { "label": "5 Jul", "value": 4.07 },
+    { "label": "17 Jul", "value": 4.0950 }
+  ],
+  "energySeries": [
+    { "label": "7 Jul", "value": 761.33 },
+    { "label": "14 Jul", "value": 773.65 },
+    { "label": "20 Jul", "value": 777.40 }
+  ],
+  "companies": [
+    { "name": "Petron Malaysia", "sector": "Oil and Gas, refining", "move": "Up 6 sen to RM3.55", "direction": "up", "note": "Top gainer as oil prices rallied on Hormuz tensions" },
+    { "name": "Hengyuan Refining", "sector": "Oil and Gas, refining", "move": "Up 8 sen to RM1.42", "direction": "up", "note": "Top gainer in the same session" },
+    { "name": "Petronas Gas", "sector": "Oil and Gas, midstream", "move": "Down 26 sen to RM17.62", "direction": "down", "note": "Declined in a separate session amid broader profit taking" },
+    { "name": "Petronas Chemicals", "sector": "Petrochemicals", "move": "Down 21 sen to RM4.58", "direction": "down", "note": "Declined in the same session as Petronas Gas" }
+  ],
+  "industryExposure": [
+    { "industry": "Oil and Gas", "level": "high", "rationale": "Direct exposure to crude price and the Hormuz shipping route. The Bursa Energy Index moves in close alignment with the crisis." },
+    { "industry": "Aviation", "level": "high", "rationale": "Jet fuel represents a major cost line, so airline margins compress quickly when oil prices spike." },
+    { "industry": "Logistics and Shipping", "level": "med", "rationale": "Freight and insurance premiums rise when the strait is contested." },
+    { "industry": "Manufacturing", "level": "med", "rationale": "Higher input and shipping costs, combined with a weaker Ringgit, raise the cost of imports." }
+  ],
+  "industryRisk": [
+    { "industry": "Oil and Gas", "level": "high", "basis": "Direct price pass through. The Energy Index rose 1.45 percent in one session on Hormuz news." },
+    { "industry": "Aviation", "level": "high", "basis": "Jet fuel cost exposure. Not yet represented in the dataset and requires company level data." },
+    { "industry": "Logistics and Shipping", "level": "med", "basis": "Freight and insurance premiums rise with strait risk. Requires freight index data." },
+    { "industry": "Petrochemicals", "level": "med", "basis": "Mixed signal so far. Petronas Chemicals fell in the same week the Energy Index rose." },
+    { "industry": "Manufacturing", "level": "low", "basis": "Indirect exposure through import costs and Ringgit weakness." }
+  ]
+}

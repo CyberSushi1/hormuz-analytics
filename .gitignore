@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+
+# Python outputs, keep out of the web app repo if you run scripts in the same folder
+__pycache__/
+*.pyc
